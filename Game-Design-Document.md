@@ -38,13 +38,39 @@ Exit
 ## Gameplay
 - For 2 people
 - Every age
+<table>
+<tr>
+<th>No.</th>
+<th>Size</th>
+<th>Number</th>
+</tr>
+<tr>
 
-No.	Size	Number
-1	1x1	4
-2	1x2	2
-3	1x3	2
-4	2x2	1
-5	1x4	1
+<td>1</td>
+<td>1x1</td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1x2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1x3</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2x2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1x5</td>
+<td>1</td>
+</tr>
+</table> 
 
 The game Is played on four 10x10 grids, two for each player. The grids are identified by letter and number in columns and rows by order. On one grid, the player arrange their own ships and records of shots by the opponent while the other grid is used to record their own shots.
 
