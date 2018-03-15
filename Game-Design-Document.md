@@ -36,8 +36,11 @@ Exit
 
 ## User Interface
 ## Gameplay
-- For 2 people
-- Every age
+<ul>
+  <li>For 2 people</li>
+  <li>Every age</li>
+</ul> 
+
 <table>
 <tr>
 <th>No.</th>
@@ -72,10 +75,14 @@ Exit
 </tr>
 </table> 
 
-The game Is played on four 10x10 grids, two for each player. The grids are identified by letter and number in columns and rows by order. On one grid, the player arrange their own ships and records of shots by the opponent while the other grid is used to record their own shots.
+<p>The game Is played on four 10x10 grids, two for each player. The grids are identified by letter and number in columns and rows by order. On one grid, the player arrange their own ships and records of shots by the opponent while the other grid is used to record their own shots.</p>
 
-Before the gameplay, each player have to secretly arrange theirs ships on a grid. 10 ships occupy a number of squares on the grid, standing either horizontally or vertically. The number of squares for each ship is described by the above table. Ships are not allowed to overlap and no ships can stand right by side, which means each of them has to be separated by at least one square.
+<p>Before the gameplay, each player have to secretly arrange theirs ships on a grid. 10 ships occupy a number of squares on the grid, standing either horizontally or vertically. The number of squares for each ship is described by the above table. Ships are not allowed to overlap and no ships can stand right by side, which means each of them has to be separated by at least one square.</p>
 
-After ships have been positioned, the game goes. The screen shows two grids on the screen, the right grid show the position of his/her own arrangement of ships and records of the opponent’s shots. The left grid records his/her shots. In each round, each player take a turn to take a target square (called a shot) t
+<p>After ships have been positioned, the game goes. The screen shows two grids on the screen, the right grid show the position of his/her own arrangement of ships and records of the opponent’s shots. The left grid records his/her shots.</p>
+
+<p>In each round, each player takes a turn to shot a target square into the opponent's grid. the opponent will inform whether or not the square is occupied by any ship. If it is a "hit", an O is ticked in that square nd the attacking player has a continuing turn to take a shot, he/she can continue to shot until he/she misses. If it is a "miss", an X is ticked in that square and turning to the opponents' turn.When a ship is gone down, all the square is occupied by it and surroundings are blackhighted in order that the attacking player will not shot to any square a second time.</p>
+
+<p>The game will proceed in a series of rounds untill all ships of a player are sunk, then their opponent wins.</p>
 
 ## Assets
