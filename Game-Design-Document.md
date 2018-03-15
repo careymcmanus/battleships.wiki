@@ -14,13 +14,16 @@ When the player turns the game on for the first time, the splash screen will pla
 The main menu will be displayed after the splash screen is finished<br>
 The main menu will contain a number of options for the player to select from:<br>
 
-Resume Game    - this option will take the player back to the last saved state<br>
-                 This allows a player to exit and come back and continue at a later time<br><br>
-Start New Game - this option will start a new game<br>
+Resume Game<br>
+                - this option will take the player back to the last saved state<br>
+                - This allows a player to exit and come back and continue at a later time<br><br>
+Start New Game <br>
+               - this option will start a new game<br>
                - When Start New Game is Selected the player will see two boards divided into grids<br>
                - One Grid will display the player's ships and the other grid will show where the player will attack                <br>
                - The screen will also have options to start a new game or quit<br>
-Settings       - this option will allow the player to change and adjust settings<br><br>
+Settings <br>       
+               - this option will allow the player to change and adjust settings<br><br>
                - adjust volume<br>
                - change grid size<br>
                - adjust colors<br><br>
