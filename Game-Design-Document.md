@@ -6,7 +6,7 @@ QUANG HUY BACH (Huy), 101426623<br>
 Pasindu Ashen Devinda Wijayapura, 101362879<br>
 Carey McManus, 7381247 </b>
 ## Overview of Gameplay
- Battleship is a two player guessing game that takes place on the sea. Each player controls battleship and each turn, player will try to shoot down the other's battleship. The game will be simple in user interface itself with minimal audio used. This project will be built using github as the repositories and c# for coding. 
+ Battleship is a two player guessing game that takes place on the sea. Each player controls battleship and each turn, player will try to shoot down the other player's battleship. The game is based on paper and pen,  so the visual will be very simple with grid based board and simple battleship model and the audio that will be used will be audio that fit the context which is sea and sail boat. This project will be built using github as the repositories and c# for coding. 
 ## Game screens and flow
 
 When the player turns the game on for the first time, they'll be taken to the main menu<br>
