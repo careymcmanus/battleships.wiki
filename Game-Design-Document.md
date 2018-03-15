@@ -36,4 +36,19 @@ Exit
 
 ## User Interface
 ## Gameplay
+- For 2 people
+- Every age
+#	Size	Number
+1	1x1	4
+2	1x2	2
+3	1x3	2
+4	2x2	1
+5	1x4	1
+
+The game Is played on four 10x10 grids, two for each player. The grids are identified by letter and number in columns and rows by order. On one grid, the player arrange their own ships and records of shots by the opponent while the other grid is used to record their own shots.
+
+Before the gameplay, each player have to secretly arrange theirs ships on a grid. 10 ships occupy a number of squares on the grid, standing either horizontally or vertically. The number of squares for each ship is described by the above table. Ships are not allowed to overlap and no ships can stand right by side, which means each of them has to be separated by at least one square.
+
+After ships have been positioned, the game goes. The screen shows two grids on the screen, the right grid show the position of his/her own arrangement of ships and records of the opponent’s shots. The left grid records his/her shots. In each round, each player take a turn to take a target square (called a shot) t
+
 ## Assets
