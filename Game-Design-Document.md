@@ -10,7 +10,8 @@ Carey McManus, 7381247 </b>
 ## Game screens and flow
 
 
-When the player turns the game on for the first time, they'll be taken to the main menu<br>
+When the player turns the game on for the first time, the splash screen will play which will constitute of a short animation introducing the game<br>
+The main menu will be displayed after the splash screen is finished<br>
 The main menu will contain a number of options for the player to select from:<br>
 
 Resume Game    - this option will take the player back to the last saved state<br>
@@ -25,6 +26,8 @@ Settings       - this option will allow the player to change and adjust settings
                - adjust colors<br><br>
 High Score     - this option will allow the player to view high scores<br><br>
 Exit           - this option will close the game window<br>
+               - the end credits will play showing the names of the people involved in the design and development of               the game<br>
+
 
 ## User Interface
 ## Gameplay
