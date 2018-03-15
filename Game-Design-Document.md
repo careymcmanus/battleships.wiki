@@ -21,14 +21,16 @@ Start New Game <br>
                - this option will start a new game<br>
                - When Start New Game is Selected the player will see two boards divided into grids<br>
                - One Grid will display the player's ships and the other grid will show where the player will attack                <br>
-               - The screen will also have options to start a new game or quit<br>
+               - The screen will also have options to start a new game or quit<br><br>
 Settings <br>       
                - this option will allow the player to change and adjust settings<br><br>
                - adjust volume<br>
                - change grid size<br>
                - adjust colors<br><br>
-High Score     - this option will allow the player to view high scores<br><br>
-Exit           - this option will close the game window<br>
+High Score <br>    
+               - this option will allow the player to view high scores<br><br>
+Exit <br>  
+               - this option will close the game window<br>
                - the end credits will play showing the names of the people involved in the design and development of               the game<br>
 
 
