@@ -38,6 +38,7 @@ Exit
 ## Gameplay
 - For 2 people
 - Every age
+
 No.	Size	Number
 1	1x1	4
 2	1x2	2
