@@ -1,5 +1,5 @@
 # BattleShips Game Design Document
-_word_
+__word__
 ## Team and Title Details
 ## Overview of Gameplay
 ## Game screens and flow
