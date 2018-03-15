@@ -1,6 +1,6 @@
 # BattleShips Game Design Document
 ## Team and Title Details
-###Battleship: Bang-Bang
+### Battleship: Bang-Bang
 <b>Endru Joshua, 101076510<br>
 QUANG HUY BACH (Huy), 101426623<br>
 Pasindu Ashen Devinda Wijayapura, 101362879<br>
