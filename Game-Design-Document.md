@@ -8,6 +8,14 @@ Carey McManus, 7381247 </b>
 ## Overview of Gameplay
  Battleship is a two player guessing game that takes place on the sea. Each player controls battleship and each turn, player will try to shoot down the other's battleship.
 ## Game screens and flow
+<b>
+When the player turns the game on for the first time, they'll be taken to the main menu<br>
+The main menu will contain a number of options for the player to select from:<br>
+Resume Game    - this option will take the player back to the last saved state<br>
+Start New Game - this option will start a new game<br>
+Settings       - this option will allow the player to change and adjust settings(audio, video, controls, etc...)<br>
+Exit           - this option will close the game window<br>
+<b>
 ## User Interface
 ## Gameplay
 ## Assets
