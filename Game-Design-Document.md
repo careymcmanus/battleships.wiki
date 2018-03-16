@@ -2,9 +2,10 @@
 ## Team and Title Details
 ### Title : Battleship: Bang-Bang
 <b>Endru Joshua, 101076510<br>
-QUANG HUY BACH (Huy), 101426623<br>
+Quang Huy Bach, 101426623<br>
 Pasindu Ashen Devinda Wijayapura, 101362879<br>
 Carey McManus, 7381247 </b>
+
 ## Overview of Gameplay
  Battleship is a two player guessing game that takes place on the sea. Each player controls battleship and each turn, player will try to shoot down the other player's battleship. The game is based on paper and pen,  so the visual will be very simple with grid based board and simple battleship model and the audio that will be used will be audio that fit the context which is sea and sail boat. This project will be built using github as the repositories and c# for coding. 
 ## Game screens and flow
@@ -35,6 +36,7 @@ Exit
 
 
 ## User Interface
+
 ## Gameplay
 <ul>
   <li>For 2 people</li>
@@ -48,7 +50,6 @@ Exit
 <th>Number</th>
 </tr>
 <tr>
-
 <td>1</td>
 <td>1x1</td>
 <td>4</td>
@@ -83,6 +84,6 @@ Exit
 
 <p>In each round, each player takes a turn to shot a target square into the opponent's grid. the opponent will inform whether or not the square is occupied by any ship. If it is a "hit", an O is ticked in that square nd the attacking player has a continuing turn to take a shot, he/she can continue to shot until he/she misses. If it is a "miss", an X is ticked in that square and turning to the opponents' turn.When a ship is gone down, all the square is occupied by it and surroundings are blackhighted in order that the attacking player will not shot to any square a second time.</p>
 
-<p>The game will proceed in a series of rounds untill all ships of a player are sunk, then their opponent wins.</p>
+<p>The game will proceed in a series of rounds until all ships of a player are sunk, then their opponent wins.</p>
 
 ## Assets
