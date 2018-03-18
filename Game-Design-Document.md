@@ -36,6 +36,9 @@ Exit
 
 
 ## User Interface
+<p>On the main screen the user will select from the different options by clicking them with their mouse</p>
+
+<p>In the play screen the user will be able to use their mouse to interact with the settings, exit and highscore options at any time. To play the game the user will only be able to interact with the board during their turn. During their turn the player can use their mouse to select of spot on the grid which indicate where they are bombing.</p>
 
 ## Gameplay
 <ul>
