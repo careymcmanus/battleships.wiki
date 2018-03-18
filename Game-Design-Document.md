@@ -90,3 +90,14 @@ Exit
 <p>The game will proceed in a series of rounds until all ships of a player are sunk, then their opponent wins.</p>
 
 ## Assets
+- Images:
+    - Image for board
+    - Images for battleships
+    - Image for explosions
+    - Image for misses
+
+- Sounds:
+    - Intro Sound
+    - Explosion Sound
+    - Miss Sound
+    
