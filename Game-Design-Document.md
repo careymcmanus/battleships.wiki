@@ -95,9 +95,12 @@ Exit
     - Images for battleships
     - Image for explosions
     - Image for misses
+    - Image for sunk battleships
+
 
 - Sounds:
     - Intro Sound
     - Explosion Sound
     - Miss Sound
-    
+    - Victory Sound
+    - Loss Sound
