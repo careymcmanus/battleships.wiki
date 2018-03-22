@@ -34,7 +34,7 @@ Exit
                - this option will close the game window<br>
                - the end credits will play showing the names of the people involved in the design and development of               the game<br>
 
-
+![Flow Diagram](https://github.com/careymcmanus/battleships/blob/master/FlowDiagram.png)
 ## User Interface
 <p>On the main screen the user will select from the different options by clicking them with their mouse</p>
 
