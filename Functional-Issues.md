@@ -1,1 +1,6 @@
 # Functional Issues
+* Placement of at start of game in not working correctly
+* Buttons sporadically disappear on the placement screen
+* Buttons cannot be interacted consistently on placement screen
+* Buttons don't behave as they should on placement screen
+* On main game screen the number of shots count increment even when invalid shot placed
