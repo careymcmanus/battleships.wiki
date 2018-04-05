@@ -1,5 +1,5 @@
 # Ideas for Extension and New Features
 
-* Creating a more exciting winning screen
-* Creating a Gameover screen
-* different map
+* Create a more exciting winning screen
+* Create a Gameover screen
+* Add more different grids and backgrounds
