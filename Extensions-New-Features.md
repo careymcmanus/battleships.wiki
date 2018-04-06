@@ -2,4 +2,5 @@
 
 * Create a more exciting winning screen
 * Create a Gameover screen
-* Add more different grids and backgrounds
+* Add different grids and backgrounds
+* Add the ability to play against a real human
