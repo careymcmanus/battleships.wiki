@@ -41,53 +41,53 @@ This presents the logics and the screen size of the game
 
 ### GameResources.vb
 This handles all the resource for the game play, including fonts, images, sounds and music
-LoadFonts: load the text font to the screen
-LoadImages: load the images to the screen
-LoadSounds: load the sound to the screen
-LoadMusic: load the music to the screen
-GameFont: get the game font from the resources
-GameImage: get the image from the resources
-GameSound: get the game sound font from the resources
-GameMusic: get the music font from the resources
-LoadResources: stores all the Game Meida Resources
-ShowLoadingScreen: display the screen with all Game Media Reources
-PlaySwinGameIntro: Display the intro for the users
-ShowMessage: Display the messege to the screen
-EndLoadingScreen: Exit the screen.
+- LoadFonts: load the text font to the screen
+- LoadImages: load the images to the screen
+- LoadSounds: load the sound to the screen
+- LoadMusic: load the music to the screen
+- GameFont: get the game font from the resources
+- GameImage: get the image from the resources
+- GameSound: get the game sound font from the resources
+- GameMusic: get the music font from the resources
+- LoadResources: stores all the Game Meida Resources
+- ShowLoadingScreen: display the screen with all Game Media Reources
+- PlaySwinGameIntro: Display the intro for the users
+- ShowMessage: Display the messege to the screen
+- EndLoadingScreen: Exit the screen.
 
 ### GameState.vb
 This handles the state of the Battleships game play to control the actions and the player's display.
 
 ### HighScoreController.vb
 This handles the display and collection of the high score data.
-LoadScores: loads the scores from the highscore text file
-SaveScores: saves the scores to the highscore text file
-DrawHighScores: show high score to the screen
-HandleHighScoreInput: handle the user input during saving the high score
-ReadHighScore: show the user's name for the high score
+- LoadScores: loads the scores from the highscore text file
+- SaveScores: saves the scores to the highscore text file
+- DrawHighScores: show high score to the screen
+- HandleHighScoreInput: handle the user input during saving the high score
+- ReadHighScore: show the user's name for the high score
 
 
 ### MenuController.vb
 This handles the drawing and user interactionss with three menus, including the main menu, the game menu and the setting menu.
-HandleMainMenu: handle the processing of the main menu when user inputs
-HandleSetupMenuInput: handle the processing of the main menu when user inputs
-HandleGameMenuInput: handle the processing of the main menu when user inputs
-DrawMainMenu: Draw main menu to the screen
-DrawGameMenu: Draw game menu to the screen
-DrawSettings: Draw setting menu to the screen
-DrawButtons: Draw buttons associated to the screen
-IsMouseOverButton: Check whether the mouse is over one of buttons in the main menu
-IsMouseOverMenu: Check whether the mouse is over one of menus in the main menu
-PerformMenuAction: perform the associacated action
-PerformMainMenuAction: perform the main menu
-PerformSetupMenuAction: perform the setting menu
-PerformGameMenuAction: perform the game menu]
+- HandleMainMenu: handle the processing of the main menu when user inputs
+- HandleSetupMenuInput: handle the processing of the main menu when user inputs
+- HandleGameMenuInput: handle the processing of the main menu when user inputs
+- DrawMainMenu: Draw main menu to the screen
+- DrawGameMenu: Draw game menu to the screen
+- DrawSettings: Draw setting menu to the screen
+- DrawButtons: Draw buttons associated to the screen
+- IsMouseOverButton: Check whether the mouse is over one of buttons in the main menu
+- IsMouseOverMenu: Check whether the mouse is over one of menus in the main menu
+- PerformMenuAction: perform the associacated action
+- PerformMainMenuAction: perform the main menu
+- PerformSetupMenuAction: perform the setting menu
+- PerformGameMenuAction: perform the game menu]
 
 ### UtilityFunctions.vb
 This handles 5 utility methods of drawing and interacting with the Mouse
-IsMouseInRectangle: Determine whether the mouse button is in a given retangle
-DrawField: Method to draw a large field with the gird and the player's ships
-DrawSmallField: Method to draw a small field showing the attacks made and the locations of ships
-DrawCustomField: Method to draw the player's grid and ships
-DrawMessenger: Method to draw a messenger to the screen
-DrawBackground: Method to draw a background to the screen
+- IsMouseInRectangle: Determine whether the mouse button is in a given retangle
+- DrawField: Method to draw a large field with the gird and the player's ships
+- DrawSmallField: Method to draw a small field showing the attacks made and the locations of ships
+- DrawCustomField: Method to draw the player's grid and ships
+- DrawMessenger: Method to draw a messenger to the screen
+- DrawBackground: Method to draw a background to the screen
