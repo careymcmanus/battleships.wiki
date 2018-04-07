@@ -19,22 +19,22 @@ This handle the player input on the end of game screen. It contains 2 functions
 
 ### GameController.vb
 This handles the control of the game, management of user input and display of the current state of the game.
-StartGame: Create a new game with AI player
-EndGame: stop listening to the old game after the new one is started
-GridChanged: Redraw the game grids with any changes
-PlayHitSequence: Display the changes on the grid whenever player hits the sequence
-PlayMissSequence: Display the changes on the grid whenever player misses the sequence
-AttackCompleted: display a messesge and play sound after player takes turn
-EndDeployment: Complete the deployment phase of the game and turn back to the battle mode
-Attack: get the player attack to the indicated row and collumn
-AIAttack: get AI attack to the indicated row and collumn
-CheckAttackResult: check the outputs of the attacks
-HandleUserInput: Check the key and mouser input to display the state of the game
-DrawScreen: draw the current state of the game
-AddNewState: Move the game to a new state
-SwitchState: end the cuurent state and add a new one
-EndCurrentState: ends the current state and return to the previous state
-SetDifficulty: Set the difficulty level of the AI player.
+- StartGame: Create a new game with AI player
+- EndGame: stop listening to the old game after the new one is started
+- GridChanged: Redraw the game grids with any changes
+- PlayHitSequence: Display the changes on the grid whenever player hits the sequence
+- PlayMissSequence: Display the changes on the grid whenever player misses the sequence
+- AttackCompleted: display a messesge and play sound after player takes turn
+- EndDeployment: Complete the deployment phase of the game and turn back to the battle mode
+- Attack: get the player attack to the indicated row and collumn
+- AIAttack: get AI attack to the indicated row and collumn
+- CheckAttackResult: check the outputs of the attacks
+- HandleUserInput: Check the key and mouser input to display the state of the game
+- DrawScreen: draw the current state of the game
+- AddNewState: Move the game to a new state
+- SwitchState: end the cuurent state and add a new one
+- EndCurrentState: ends the current state and return to the previous state
+- SetDifficulty: Set the difficulty level of the AI player.
 
 ### GameLogic.vb
 This presents the logics and the screen size of the game
