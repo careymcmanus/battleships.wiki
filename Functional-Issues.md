@@ -10,6 +10,7 @@
 * AI difficulty is set to hard for all options
 
 * Confusion to set location of ships which one should be vertical and horizontal.
+* Ship cannot be placed at user's cursor point
 * Warning messages are not good enough to warn players
 * Background sound is too serious and creepy
 * Functional Random still gets fault
