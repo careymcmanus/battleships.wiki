@@ -5,7 +5,7 @@
 * Buttons sporadically disappear on the placement screen
 * Buttons cannot be interacted consistently on placement screen(Clarification)
 * Buttons don't behave as they should on placement screen (make clearer)
-* On main game screen the number of shots count increment even when invalid shot placed
+* On main game screen the score increase even though shot is invalid
 * Cannot save High Score
 * AI difficulty is set to hard for all options
 
