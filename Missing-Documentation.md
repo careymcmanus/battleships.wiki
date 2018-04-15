@@ -25,5 +25,5 @@ The white spaces are neat which makes the code easily readable.
 ## **Community Documentation**
 There is no community Documentation which seems not important for this small project.
 
-## **Uses the Leftover Documentation.**
+## **The Usage of Leftover Documentation.**
 The Comment is great that tells us what the code is doing which gave us a sufficient understanding of what the code does and how it does it which can be used when we want to implement the new code or repair the code
