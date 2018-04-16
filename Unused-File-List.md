@@ -1,4 +1,4 @@
-# This is the list of unused files
+# List of unused files
 
 ### Resources\images
 * fdFile
