@@ -22,3 +22,44 @@ SCORES_LEFT:  Score  <br>
 SHOTS_TOP: Shots Score <br>
 HITS_TOP : Hits count <br>
 SPLASH_TOP : Spash count
+
+# Deployment Controller
+This handles the player actions during the deployment phase of the game
+
+## HandleDeploymentInput
+Handles the start of the game where the ships are placed on board, random placement can be selected<br>
+_currentdirection - sets placement of ships from vertical to horizontal<br>
+selected          - hold the selected ship<br>
+
+## DoDeployClick
+Deploys a ship to a part of the board where mouse pointer is placed<br>
+mouse - used to record mouse position<br>
+row   - used to record row of game board where mouse is on<br>
+col   - used to record col of game board where mouse is on<br>
+
+## DrawDeployment
+Draws the deployment screen showing the field and the ships the game deploys for the player<br>
+_currentdirection - used to draw the game according to ship allignment<br>
+i                 - count of the number of ships<br>
+sn                - ship name<br>
+
+## GetShipMouseIsOver
+Gets the ship the mouse is currently over in the selection panel<br>
+sn - ship name<br>
+i  - count of the number of ships<br>
+
+# EndingGameController
+
+## DrawEndOfGame
+Draw the end game screen showing the win/lose state<br>
+toDraw           - sets the size of the rectangle showing the text<br>
+whatShouldIPrint - holds the text saying "YOU LOSE!" or "--WINNER--"<br>
+
+## HandleEndOfGameInput
+Handles the input during the end of the game. Any interaction will result in it reading in the high score
+
+# GameState
+GameState shows the state of the game play. Used to control actions and view displayed to the player
+
+# GameLogic
+Opens the graphic window, loads resources, plays background music, handles user input and draws screen
