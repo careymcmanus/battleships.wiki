@@ -1,4 +1,4 @@
-# DiscoveryController.vb
+# DiscoveryController
 handle discovery phase<br>
 
 ## HandleDiscoveryInput
@@ -23,7 +23,7 @@ SHOTS_TOP: Shots Score <br>
 HITS_TOP : Hits count <br>
 SPLASH_TOP : Spash count
 
-# DeploymentController.vb
+# DeploymentController
 This handles the player actions during the deployment phase of the game
 
 ## HandleDeploymentInput
@@ -48,7 +48,7 @@ Gets the ship the mouse is currently over in the selection panel<br>
 sn - ship name<br>
 i  - count of the number of ships<br>
 
-# EndingGameController.vb
+# EndingGameController
 
 ## DrawEndOfGame
 Draw the end game screen showing the win/lose state<br>
@@ -64,7 +64,7 @@ GameState shows the state of the game play. Used to control actions and view dis
 # GameLogic.vb
 Opens the graphic window, loads resources, plays background music, handles user input and draws screen
 
-#EndingGameController.vb
+#EndingGameController
 
 ## DrawEndOfGame
 Draw end of game screen
@@ -79,7 +79,7 @@ handle input in end of the game
 check if left mouse, return, or escape have been pushed. Then it will call ReadHighScore function
 
 
-# MenuController.vb
+# MenuController
 control the menu section of the game
 it will draw the menu box, images, and also messages. 
 all the "Private Const" is a variable to place each image to the menu field
@@ -131,7 +131,7 @@ it will check if it mainmenu, gamemenu , or setupmenu and it will call the appro
 ## PerformGameMenuAction
 all is the same , it will perform action for button that is clicked.
 
-# GameState.vb
+# GameState
 represent the state of the game play
 
 ## GameState
