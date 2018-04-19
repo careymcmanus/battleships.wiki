@@ -67,63 +67,63 @@ Opens the graphic window, loads resources, plays background music, handles user 
 #EndingGameController
 
 ## DrawEndOfGame
-Draw end of game screen
-it will draw the field for end game screen, determine who is the winner, then type the message
+Draw end of game screen<br>
+it will draw the field for end game screen, determine who is the winner, then type the message<br>
 
 
-toDraw is to draw rectangle in certain location
+toDraw is to draw rectangle in certain location<br>
 whatShouldIPrint is to determine what will be printed in the end game screen
 
 ##HandleEndOfGameInput 
-handle input in end of the game
+handle input in end of the game<br>
 check if left mouse, return, or escape have been pushed. Then it will call ReadHighScore function
 
 
 # MenuController
-control the menu section of the game
-it will draw the menu box, images, and also messages. 
+control the menu section of the game <br>
+it will draw the menu box, images, and also messages.  <br>
 all the "Private Const" is a variable to place each image to the menu field
 
 ## HandleGameMenuInput
-Handle input in the menu
-Plyaer can return to game , surrender, or quit
+Handle input in the menu <br>
+Plyaer can return to game , surrender, or quit <br>
 it will call handlemenuinput
 
 ## HandleMenuInput
-Handle input for the specific menu
-if user press escape it will end the game state
-it also tracks if one of the menu button have been clicked.
+Handle input for the specific menu <br>
+if user press escape it will end the game state <br>
+it also tracks if one of the menu button have been clicked. <br>
 it will call  PerformMenuAction
 
 ## DrawMainMenu
-Draw Main menu
+Draw Main menu<br>
 Call DrawButtons function
 
 ## DrawGameMenu
-draw game menu
+draw game menu<br>
 call DrawButtons function
 
 ## DrawSettings
-draw setting screen
-Call DrawButtons function
-## DrawButtons (int)
-draw buttons
+draw setting screen <br>
+Call DrawButtons function <br>
+## DrawButtons (int) <br>
+draw buttons <br>
 call DrawButtons (int, int, int )
 
 ##  DrawButtons (int, int, intz)
-btnTop = to coordinate the button
+btnTop = to coordinate the button <br>
 toDraw = to draw the button
 
 ## IsMouseOverVButton
-to know if the mouse is hovering the button main menu
+to know if the mouse is hovering the button main menu <br>
 it will return IsMouseOverMenu function
 
 ## IsMouseOverMenu
- check if mouse if its hovering one of the button in the menu
+ check if mouse if its hovering one of the button in the menu <br>
 it will return isMouseInRectangle
 
 ## PerformMenuAction
-it will perform action bif button has been clicked.
+it will perform action bif button has been clicked. <br>
 it will check if it mainmenu, gamemenu , or setupmenu and it will call the appropriate function
 
 ## PerformMainMenuAction
