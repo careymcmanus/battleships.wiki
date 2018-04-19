@@ -1,5 +1,5 @@
 # File List with Descriptions
-##src files
+## src files
 ### DeploymentController.vb
 This handles the player actions during the deployment phase of the game. It contains four 
 - HandleDeploymentInput: determines what actions to do based on player input
@@ -93,12 +93,21 @@ This handles 5 utility methods of drawing and interacting with the Mouse
 - DrawMessenger: Method to draw a messenger to the screen
 - DrawBackground: Method to draw a background to the screen
 
-##Resources files
-###animations
-###bundles
-###fonts
-###images
-###sounds
-###SwinGame.icns
-###SwinGame.ico
-###highscores.txt
+## Resources files
+
+### animations
+includes splash.txt and starup.txt, which are Swin Game splash screen Animation for the game.
+### bundles
+includes FileDiaLog.txt and splash.txt, which are abstract images, font, sound and panel.
+### fonts
+includes arial.ttt, cour.ttt, ffaccess.ttt and maven_pro_regular.ttt, which are text fonts for the Game
+### images
+contains nearly 40 images which are in png, to load the game.
+### sounds
+contains 10 sound track (background sound and animation sound)
+### SwinGame.icns
+Swin Game startup
+### SwinGame.ico
+Swingame icon
+### highscores.txt
+text file to store database of high scorers.
