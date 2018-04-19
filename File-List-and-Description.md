@@ -1,4 +1,5 @@
 # File List with Descriptions
+##src files
 ### DeploymentController.vb
 This handles the player actions during the deployment phase of the game. It contains four 
 - HandleDeploymentInput: determines what actions to do based on player input
@@ -91,3 +92,13 @@ This handles 5 utility methods of drawing and interacting with the Mouse
 - DrawCustomField: Method to draw the player's grid and ships
 - DrawMessenger: Method to draw a messenger to the screen
 - DrawBackground: Method to draw a background to the screen
+
+##Resources files
+###animations
+###bundles
+###fonts
+###images
+###sounds
+###SwinGame.icns
+###SwinGame.ico
+###highscores.txt
