@@ -96,18 +96,18 @@ This handles 5 utility methods of drawing and interacting with the Mouse
 ## Resources files
 
 ### animations
-includes splash.txt and starup.txt, which are Swin Game splash screen Animation for the game.
+- includes splash.txt and starup.txt, which are Swin Game splash screen Animation for the game.
 ### bundles
-includes FileDiaLog.txt and splash.txt, which are abstract images, font, sound and panel.
+- includes FileDiaLog.txt and splash.txt, which are abstract images, font, sound and panel.
 ### fonts
-includes arial.ttt, cour.ttt, ffaccess.ttt and maven_pro_regular.ttt, which are text fonts for the Game
+- includes arial.ttt, cour.ttt, ffaccess.ttt and maven_pro_regular.ttt, which are text fonts for the Game
 ### images
-contains nearly 40 images which are in png, to load the game.
+- contains nearly 40 images which are in png, to load the game.
 ### sounds
-contains 10 sound track (background sound and animation sound)
+- contains 10 sound track (background sound and animation sound)
 ### SwinGame.icns
-Swin Game startup
+- Swin Game startup
 ### SwinGame.ico
-Swingame icon
+- Swingame icon
 ### highscores.txt
-text file to store database of high scorers.
+- text file to store database of high scorers.
