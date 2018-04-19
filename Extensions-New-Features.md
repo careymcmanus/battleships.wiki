@@ -26,3 +26,4 @@ After the play
 * Create a Game Over screen
 * Add "Rematch", "Save" the high score and "Exit" buttons
 * Stats of total match (Total Ship destroyed, Total win)
+* Add more characters to name when saving high score
