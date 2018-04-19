@@ -129,10 +129,3 @@ it will check if it mainmenu, gamemenu , or setupmenu and it will call the appro
 ## PerformSetupMenuAction
 ## PerformGameMenuAction
 all is the same , it will perform action for button that is clicked.
-
-# GameState
-represent the state of the game play
-
-## GameState
-
-it tells if player is doing something like discovering, quitting, or alter setting
