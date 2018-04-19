@@ -63,3 +63,70 @@ GameState shows the state of the game play. Used to control actions and view dis
 
 # GameLogic.vb
 Opens the graphic window, loads resources, plays background music, handles user input and draws screen
+
+#EndingGameController.vb
+
+## DrawEndOfGame
+Draw end of game screen
+it will draw the field for end game screen, determine who is the winner, then type the message
+
+
+toDraw is to draw rectangle in certain location
+whatShouldIPrint is to determine what will be printed in the end game screen
+
+##HandleEndOfGameInput 
+handle input in end of the game
+check if left mouse, return, or escape have been pushed. Then it will call ReadHighScore function
+
+
+# MenuController.vb
+control the menu section of the game
+it will draw the menu box, images, and also messages. 
+all the "Private Const" is a variable to place each image to the menu field
+
+## HandleGameMenuInput
+Handle input in the menu
+Plyaer can return to game , surrender, or quit
+it will call handlemenuinput
+
+## HandleMenuInput
+Handle input for the specific menu
+if user press escape it will end the game state
+it also tracks if one of the menu button have been clicked.
+it will call  PerformMenuAction
+
+## DrawMainMenu
+Draw Main menu
+Call DrawButtons function
+
+## DrawGameMenu
+draw game menu
+call DrawButtons function
+
+## DrawSettings
+draw setting screen
+Call DrawButtons function
+## DrawButtons (int)
+draw buttons
+call DrawButtons (int, int, int )
+
+##  DrawButtons (int, int, intz)
+btnTop = to coordinate the button
+toDraw = to draw the button
+
+## IsMouseOverVButton
+to know if the mouse is hovering the button main menu
+it will return IsMouseOverMenu function
+
+## IsMouseOverMenu
+ check if mouse if its hovering one of the button in the menu
+it will return isMouseInRectangle
+
+## PerformMenuAction
+it will perform action bif button has been clicked.
+it will check if it mainmenu, gamemenu , or setupmenu and it will call the appropriate function
+
+## PerformMainMenuAction
+## PerformSetupMenuAction
+## PerformGameMenuAction
+all is the same , it will perform action for button that is clicked.
