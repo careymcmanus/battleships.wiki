@@ -23,7 +23,7 @@ SHOTS_TOP: Shots Score <br>
 HITS_TOP : Hits count <br>
 SPLASH_TOP : Spash count
 
-# Deployment Controller
+# DeploymentController.vb
 This handles the player actions during the deployment phase of the game
 
 ## HandleDeploymentInput
@@ -48,7 +48,7 @@ Gets the ship the mouse is currently over in the selection panel<br>
 sn - ship name<br>
 i  - count of the number of ships<br>
 
-# EndingGameController
+# EndingGameController.vb
 
 ## DrawEndOfGame
 Draw the end game screen showing the win/lose state<br>
@@ -58,8 +58,8 @@ whatShouldIPrint - holds the text saying "YOU LOSE!" or "--WINNER--"<br>
 ## HandleEndOfGameInput
 Handles the input during the end of the game. Any interaction will result in it reading in the high score
 
-# GameState
+# GameState.vb
 GameState shows the state of the game play. Used to control actions and view displayed to the player
 
-# GameLogic
+# GameLogic.vb
 Opens the graphic window, loads resources, plays background music, handles user input and draws screen
