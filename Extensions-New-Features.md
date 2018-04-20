@@ -8,8 +8,8 @@ General
 * Add store mode: the money gained from each match will be able to buy some special equips to assist them in next match
 * "Quit" button has a confirmation message to quit, avoid accidentally quitting. 
 * better graphics for ship
-*different graphic for ship
-*Player can create their own ship
+* different graphic for ship
+* Player can create their own ship
 
 Before the play
 * Add "back" button
